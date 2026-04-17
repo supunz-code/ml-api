@@ -1,0 +1,35 @@
+Dataset loaded
+   android.permission.WRITE_EXTERNAL_STORAGE  ...    label
+0                                          1  ...  malware
+1                                          0  ...  malware
+2                                          0  ...  malware
+3                                          1  ...  malware
+4                                          1  ...  malware
+
+[5 rows x 2830 columns]
+
+Label distribution:
+label
+malware    6995
+benign     4872
+Name: count, dtype: int64
+Training samples: 9493
+Testing samples: 2374
+Model training completed
+Model accuracy: 0.9338668913226622
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      benign       0.92      0.91      0.92       975
+     malware       0.94      0.95      0.94      1399
+
+    accuracy                           0.93      2374
+   macro avg       0.93      0.93      0.93      2374
+weighted avg       0.93      0.93      0.93      2374
+
+
+Confusion Matrix:
+[[ 892   83]
+ [  74 1325]]
+Model and columns saved
